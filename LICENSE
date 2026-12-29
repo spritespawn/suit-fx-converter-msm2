@@ -1,0 +1,13 @@
+Copyright (c) 2026 Mannie. All rights reserved.
+
+Suit FX Converter by Mannie is provided for personal use in converting
+Marvel's Spider-Man 2 suit mods. You may download and use it to convert
+suits. You may not sell it, redistribute modified copies, decompile or
+reverse engineer it, or extract its internal data for reuse.
+
+This tool bundles third-party open-source software (Python, NumPy, SciPy,
+python-lz4, texture2ddecoder, three.js, and the Archivo Narrow and IBM Plex
+fonts). Those components remain under their own licenses, included in the
+LICENSES folder of the download. This notice does not alter those licenses.
+
+THE TOOL IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.

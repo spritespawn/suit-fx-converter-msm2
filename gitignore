@@ -1,0 +1,7 @@
+# never commit the packaged download (it goes in Releases)
+*.zip
+# local junk
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
