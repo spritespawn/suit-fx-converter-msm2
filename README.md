@@ -41,12 +41,12 @@ Point it at a suit, convert, and install the result with Overstrike.
 - Animated suits are skipped unless you tick Convert anyway.
 - After a game update, convert and reinstall again, since updates can break mods.
 - Convert your suits from the originals with this build, and test the results before relying on them.
+- IMPORTANT - Expect bugs with certain modded suits with unusual build types or proportions.
 
 ## Troubleshooting
 
 - Effects not applying, or a crash on install: you almost certainly installed while the converter was still open. Close it, wait a few seconds, then Install Mods.
 - Windows SmartScreen or your antivirus may warn about the app because it is a new, unsigned tool. Choose More info then Run anyway if you trust it.
-- Still stuck: send me `Suit_FX_Converter.log` from the tool folder.
 
 ## Is it safe?
 
